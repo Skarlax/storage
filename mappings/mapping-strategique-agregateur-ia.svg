@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Arial, Helvetica, sans-serif">
+
+  <!-- Fond -->
+  <rect width="900" height="620" fill="#f8fafc" rx="12"/>
+
+  <!-- Titre -->
+  <text x="450" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1a2e">Mapping Stratégique — Agrégateur d'abonnements IA</text>
+  <text x="450" y="58" text-anchor="middle" font-size="12" fill="#6b7280">Axes : Cible (Grand public ↔ Entreprises) × Proposition de valeur (Accès multi-LLM ↔ Plateforme agents/workflows)</text>
+
+  <!-- Zone de tracé -->
+  <!-- Axe X horizontal -->
+  <line x1="80" y1="340" x2="820" y2="340" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <!-- Axe Y vertical -->
+  <line x1="450" y1="80" x2="450" y2="580" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- Flèches axes -->
+  <polygon points="820,336 834,340 820,344" fill="#94a3b8"/>
+  <polygon points="80,336 66,340 80,344" fill="#94a3b8"/>
+  <polygon points="446,80 450,66 454,80" fill="#94a3b8"/>
+  <polygon points="446,580 450,594 454,580" fill="#94a3b8"/>
+
+  <!-- Labels axes -->
+  <text x="840" y="344" font-size="12" font-weight="600" fill="#475569">Entreprises</text>
+  <text x="20" y="344" font-size="12" font-weight="600" fill="#475569" text-anchor="start">Grand</text>
+  <text x="20" y="358" font-size="12" font-weight="600" fill="#475569" text-anchor="start">public</text>
+  <text x="450" y="62" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Plateforme agents / workflows</text>
+  <text x="450" y="608" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Accès multi-LLM simple</text>
+
+  <!-- Quadrants labels -->
+  <text x="240" y="105" text-anchor="middle" font-size="11" fill="#94a3b8" font-style="italic">Technique avancé</text>
+  <text x="240" y="120" text-anchor="middle" font-size="11" fill="#94a3b8" font-style="italic">grand public</text>
+  <text x="660" y="105" text-anchor="middle" font-size="11" fill="#10b981" font-style="italic" font-weight="700">✦ OPPORTUNITÉ</text>
+  <text x="660" y="120" text-anchor="middle" font-size="11" fill="#10b981" font-style="italic">Agents B2B Europe</text>
+  <text x="240" y="555" text-anchor="middle" font-size="11" fill="#94a3b8" font-style="italic">Chatbots grand public</text>
+  <text x="240" y="570" text-anchor="middle" font-size="11" fill="#94a3b8" font-style="italic">(marché saturé)</text>
+  <text x="660" y="555" text-anchor="middle" font-size="11" fill="#94a3b8" font-style="italic">B2B simple</text>
+  <text x="660" y="570" text-anchor="middle" font-size="11" fill="#94a3b8" font-style="italic">(désert de demande)</text>
+
+  <!-- Zone opportunité surlignée -->
+  <rect x="452" y="82" width="366" height="256" fill="#d1fae5" opacity="0.3" rx="8"/>
+
+  <!-- ===== CONCURRENTS ===== -->
+
+  <!-- Poe — bas gauche -->
+  <circle cx="190" cy="460" r="28" fill="#6366f1" opacity="0.85"/>
+  <text x="190" y="457" text-anchor="middle" font-size="11" font-weight="700" fill="white">Poe</text>
+  <text x="190" y="470" text-anchor="middle" font-size="9" fill="white">Quora</text>
+
+  <!-- AiZolo — bas gauche -->
+  <circle cx="280" cy="500" r="22" fill="#8b5cf6" opacity="0.85"/>
+  <text x="280" y="497" text-anchor="middle" font-size="10" font-weight="700" fill="white">AiZolo</text>
+  <text x="280" y="509" text-anchor="middle" font-size="8" fill="white">$9.90</text>
+
+  <!-- Mammouth — bas gauche -->
+  <circle cx="155" cy="510" r="20" fill="#a78bfa" opacity="0.85"/>
+  <text x="155" y="507" text-anchor="middle" font-size="10" font-weight="700" fill="white">Mam-</text>
+  <text x="155" y="519" text-anchor="middle" font-size="10" font-weight="700" fill="white">mouth</text>
+
+  <!-- Monica — bas gauche -->
+  <circle cx="330" cy="455" r="18" fill="#c4b5fd" opacity="0.85"/>
+  <text x="330" y="459" text-anchor="middle" font-size="10" font-weight="700" fill="#4c1d95">Monica</text>
+
+  <!-- Perplexity — bas centre-droite -->
+  <circle cx="560" cy="430" r="26" fill="#0ea5e9" opacity="0.85"/>
+  <text x="560" y="427" text-anchor="middle" font-size="10" font-weight="700" fill="white">Per-</text>
+  <text x="560" y="439" text-anchor="middle" font-size="10" font-weight="700" fill="white">plexity</text>
+
+  <!-- OpenRouter — haut gauche -->
+  <circle cx="310" cy="175" r="30" fill="#f59e0b" opacity="0.9"/>
+  <text x="310" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="white">Open</text>
+  <text x="310" y="184" text-anchor="middle" font-size="10" font-weight="700" fill="white">Router</text>
+
+  <!-- TypingMind — haut gauche -->
+  <circle cx="200" cy="230" r="24" fill="#f97316" opacity="0.85"/>
+  <text x="200" y="227" text-anchor="middle" font-size="10" font-weight="700" fill="white">Typing</text>
+  <text x="200" y="239" text-anchor="middle" font-size="10" font-weight="700" fill="white">Mind</text>
+
+  <!-- Together AI — haut gauche -->
+  <circle cx="370" cy="140" r="22" fill="#fb923c" opacity="0.85"/>
+  <text x="370" y="137" text-anchor="middle" font-size="9" font-weight="700" fill="white">Together</text>
+  <text x="370" y="149" text-anchor="middle" font-size="9" font-weight="700" fill="white">AI</text>
+
+  <!-- Supernovas AI — haut droite -->
+  <circle cx="680" cy="160" r="26" fill="#10b981" opacity="0.9"/>
+  <text x="680" y="157" text-anchor="middle" font-size="10" font-weight="700" fill="white">Super-</text>
+  <text x="680" y="169" text-anchor="middle" font-size="10" font-weight="700" fill="white">novas</text>
+
+  <!-- TeamAI — haut droite -->
+  <circle cx="760" cy="210" r="22" fill="#059669" opacity="0.85"/>
+  <text x="760" y="207" text-anchor="middle" font-size="10" font-weight="700" fill="white">Team</text>
+  <text x="760" y="219" text-anchor="middle" font-size="10" font-weight="700" fill="white">AI</text>
+
+  <!-- Microsoft Copilot — haut droite -->
+  <circle cx="700" cy="260" r="28" fill="#0078d4" opacity="0.85"/>
+  <text x="700" y="254" text-anchor="middle" font-size="9" font-weight="700" fill="white">Microsoft</text>
+  <text x="700" y="266" text-anchor="middle" font-size="9" font-weight="700" fill="white">Copilot</text>
+  <text x="700" y="278" text-anchor="middle" font-size="9" fill="white">+365</text>
+
+  <!-- ÉTOILE Opportunité -->
+  <polygon points="620,175 626,193 645,193 630,204 636,222 620,211 604,222 610,204 595,193 614,193" fill="#10b981" opacity="0.9"/>
+  <text x="620" y="238" text-anchor="middle" font-size="10" font-weight="700" fill="#065f46">Votre projet</text>
+  <text x="620" y="250" text-anchor="middle" font-size="9" fill="#065f46">(positionnement cible)</text>
+
+  <!-- Légende -->
+  <rect x="80" y="588" width="740" height="24" fill="#f1f5f9" rx="6"/>
+  <circle cx="110" cy="600" r="6" fill="#6366f1"/><text x="122" y="604" font-size="10" fill="#374151">Grand public UI</text>
+  <circle cx="220" cy="600" r="6" fill="#f59e0b"/><text x="232" y="604" font-size="10" fill="#374151">API Gateway dev</text>
+  <circle cx="340" cy="600" r="6" fill="#10b981"/><text x="352" y="604" font-size="10" fill="#374151">Enterprise / Agents</text>
+  <circle cx="465" cy="600" r="6" fill="#0078d4"/><text x="477" y="604" font-size="10" fill="#374151">Suite intégrée (Big Tech)</text>
+  <polygon points="620,596 624,608 632,608 626,615 628,624 620,619 612,624 614,615 608,608 616,608" fill="#10b981" opacity="0.9"/>
+  <text x="638" y="604" font-size="10" fill="#065f46" font-weight="700">Opportunité identifiée</text>
+
+</svg>
